@@ -1,0 +1,165 @@
+{
+  "hero": {
+    "title": "TÔN GIÁO TRONG THỜI KỲ QUÁ ĐỘ LÊN CHỦ NGHĨA XÃ HỘI",
+    "subtitle": "Nghiên cứu khoa học về thế giới quan, bản chất, lịch sử và xu hướng phát triển của tôn giáo.",
+    "cta": "Bắt Đầu Nghiên Cứu"
+  },
+  "concepts": [
+    {
+      "id": "concept-1",
+      "title": "Hiệu Năng Tối Ưu",
+      "description": "Nhờ vào sức mạnh của Vite và React, ứng dụng tải cực nhanh và phản hồi tức thì."
+    },
+    {
+      "id": "concept-2",
+      "title": "Giao Diện Đẹp Mắt",
+      "description": "Sử dụng Tailwind CSS để tùy biến giao diện nhanh chóng, mượt mà và trực quan."
+    },
+    {
+      "id": "concept-3",
+      "title": "Chuyển Động Mượt Mà",
+      "description": "Framer Motion mang đến trải nghiệm tương tác tự nhiên và thu hút người dùng."
+    }
+  ],
+  "timeline": [
+    {
+      "step": "01",
+      "title": "Lập Kế Hoạch & Thiết Kế",
+      "description": "Phác thảo ý tưởng và thiết kế giao diện người dùng (UI/UX) chi tiết."
+    },
+    {
+      "step": "02",
+      "title": "Khởi Tạo Dự Án",
+      "description": "Thiết lập cấu trúc thư mục chuẩn và cấu hình các thư viện cốt lõi."
+    },
+    {
+      "step": "03",
+      "title": "Phát Triển Component",
+      "description": "Xây dựng các thành phần giao diện độc lập, tái sử dụng được."
+    },
+    {
+      "step": "04",
+      "title": "Tích Hợp Hiệu Ứng",
+      "description": "Thêm các hiệu ứng chuyển động với Framer Motion và tối ưu hóa trải nghiệm."
+    }
+  ],
+  "cards": [
+    {
+      "id": "card-1",
+      "title": "Khám Phá Vũ Trụ",
+      "description": "Tìm hiểu về các hành tinh xa xôi và những bí ẩn chưa có lời giải đáp.",
+      "imagePath": "hero/universe.jpg"
+    },
+    {
+      "id": "card-2",
+      "title": "Trí Tuệ Nhân Tạo",
+      "description": "Tương lai của công nghệ và sự phát triển vượt bậc của mô hình AI.",
+      "imagePath": "concepts/ai-brain.jpg"
+    },
+    {
+      "id": "card-3",
+      "title": "Thành Phố Tương Lai",
+      "description": "Kiến trúc xanh và hệ thống giao thông thông minh của tương lai.",
+      "imagePath": "timeline/future-city.jpg"
+    }
+  ],
+  "marxistViews": [
+    {
+      "id": "node-1",
+      "title": "Bản Chất Của Tôn Giáo",
+      "badge": "Bản Chất",
+      "description": "Tôn giáo là một hình thái ý thức xã hội phản ánh hoang đường, hư ảo hiện thực khách quan vào đầu óc con người. Khi con người bất lực trước sức mạnh tự nhiên và xã hội, họ tìm kiếm sự giải thoát qua thần linh.",
+      "quote": "\"Tôn giáo là tiếng thở dài của chúng sinh bị áp bức... là thuốc phiện của nhân dân.\"",
+      "author": "Karl Marx"
+    },
+    {
+      "id": "node-2",
+      "title": "Nguồn Gốc Của Tôn Giáo",
+      "badge": "Nguồn Gốc",
+      "description": "Xuất phát từ 3 nguồn gốc chính: (1) Tự nhiên - xã hội: Sự bất lực trước thiên tai và áp bức giai cấp; (2) Nhận thức: Giới hạn hiểu biết về thế giới khách quan; (3) Tâm lý: Nỗi sợ hãi và mong muốn bình an.",
+      "quote": "\"Sự sợ hãi tạo ra thần linh đầu tiên.\"",
+      "author": "Lucretius"
+    },
+    {
+      "id": "node-3",
+      "title": "Tính Chất Của Tôn Giáo",
+      "badge": "Tính Chất",
+      "description": "Có 3 tính chất căn bản: (1) Tính lịch sử: Có sự bắt đầu và sẽ mất đi khi các điều kiện xã hội thay đổi; (2) Tính quần chúng: Nơi sinh hoạt văn hóa của số đông quần chúng; (3) Tính chính trị: Bị giai cấp thống trị lợi dụng.",
+      "quote": "\"Trong thời kỳ quá độ, cần tôn trọng tự do tín ngưỡng tôn giáo trên cơ sở đoàn kết quần chúng nhân dân.\"",
+      "author": "V.I. Lenin"
+    }
+  ],
+  "conceptTriad": [
+    {
+      "id": "triad-1",
+      "title": "Tín Ngưỡng",
+      "subtitle": "Niềm tin xã hội lành mạnh",
+      "description": "Hệ thống niềm tin hướng thiện hướng về các giá trị tinh thần thiêng liêng, thờ cúng tổ tiên, thể hiện đạo lý uống nước nhớ nguồn của văn hóa dân tộc.",
+      "badge": "Tín Ngưỡng Lành Mạnh",
+      "glowColor": "yellow"
+    },
+    {
+      "id": "triad-2",
+      "title": "Mê Tín",
+      "subtitle": "Niềm tin cảm tính mơ hồ",
+      "description": "Mức độ tin tưởng mù quáng vào các liên hệ siêu nhiên huyễn hoặc giữa các sự vật, hiện tượng không có cơ sở khoa học (như đốt vàng mã, kiêng số xấu).",
+      "badge": "Mê Tín Cảm Tính",
+      "glowColor": "orange"
+    },
+    {
+      "id": "triad-3",
+      "title": "Mê Tín Dị Đoan",
+      "badge": "Hành Vi Cực Đoan",
+      "subtitle": "Hành vi cuồng tín cực đoan",
+      "description": "Niềm tin cực đoan dẫn đến các hành vi kỳ quái, phản khoa học, gây thiệt hại nghiêm trọng về kinh tế, sức khỏe vật chất và tinh thần xã hội.",
+      "glowColor": "red"
+    }
+  ],
+  "storytellerSplit": [
+    {
+      "id": "part-a",
+      "badge": "Phần A • Thực Tiễn",
+      "title": "Đặc Điểm Tôn Giáo Tại Việt Nam",
+      "subtitle": "Đa dạng trong hòa hợp và đồng hành cùng dân tộc",
+      "paragraphs": [
+        "Việt Nam là một quốc gia đa dạng về tôn giáo với khoảng 16 tôn giáo khác nhau đã được công nhận tư cách pháp nhân (như Phật giáo, Công giáo, Tin lành, Cao đài, Hòa hảo, Hồi giáo,...). Sự đa dạng này tạo nên một bức tranh tâm linh vô cùng phong phú và sinh động trong đời sống văn hóa xã hội Việt Nam.",
+        "Điểm đặc biệt nhất của đời sống tâm linh Việt Nam là tính đan xen, hòa hợp và tôn trọng lẫn nhau. Giữa các tôn giáo hiếm khi xảy ra xung đột, tranh chấp gay gắt. Ngược lại, người dân Việt Nam có truyền thống dung hợp tôn giáo: một gia đình có thể vừa thờ cúng tổ tiên (tín ngưỡng dân gian) vừa đi lễ chùa vào ngày rằm, mùng một.",
+        "Các tôn giáo du nhập vào Việt Nam đều trải qua quá trình Việt hóa mạnh mẽ để thích nghi và hòa nhập vào dòng chảy lịch sử dân tộc. Tinh thần đồng hành cùng dân tộc, hộ quốc an dân luôn là kim chỉ nam cho hoạt động của các tổ chức tôn giáo chính thống tại Việt Nam hiện nay."
+      ]
+    },
+    {
+      "id": "part-b",
+      "badge": "Phần B • Chính Sách",
+      "title": "Chính Sách Tôn Giáo Việt Nam",
+      "subtitle": "Bảo đảm tự do tín ngưỡng và đại đoàn kết",
+      "paragraphs": [
+        "Hiến pháp nước Cộng hòa Xã hội Chủ nghĩa Việt Nam khẳng định: Mọi công dân đều có quyền tự do tín ngưỡng, tôn giáo; theo hoặc không theo một tôn giáo nào; các tôn giáo đều bình đẳng trước pháp luật. Nhà nước tôn trọng và bảo hộ quyền tự do tín ngưỡng, tôn giáo của mọi người.",
+        "Cốt lõi chính sách tôn giáo của Đảng và Nhà nước Việt Nam là xây dựng khối đại đoàn kết toàn dân tộc. Đoàn kết giữa đồng bào theo đạo và đồng bào không theo đạo; đoàn kết giữa các tôn giáo khác nhau để cùng chung tay xây dựng đất nước phồn vinh, hạnh phúc, hạn chế tối đa các biểu hiện chia rẽ bè phái.",
+        "Đồng thời, pháp luật Việt Nam cũng nghiêm cấm mọi hành vi lợi dụng tín ngưỡng, tôn giáo để xâm phạm an ninh quốc gia, trật tự an toàn xã hội, trục lợi bất chính hoặc phá hoại khối đại đoàn kết toàn dân. Mọi hoạt động tôn giáo phải diễn ra lành mạnh, công khai và tuân thủ các quy định pháp luật."
+      ]
+    }
+  ],
+  "aiTools": [
+    {
+      "id": "ai-1",
+      "title": "ChatGPT",
+      "description": "Trợ lý AI mạnh mẽ từ OpenAI, hỗ trợ phân tích dữ liệu, viết nội dung và giải quyết vấn đề phức tạp trong nghiên cứu.",
+      "icon": "💬",
+      "color": "from-green-500 to-emerald-600"
+    },
+    {
+      "id": "ai-2",
+      "title": "Gemini",
+      "description": "Mô hình AI đa phương thức từ Google, khả năng xử lý văn bản, hình ảnh và mã nguồn với độ chính xác cao.",
+      "icon": "✨",
+      "color": "from-blue-500 to-cyan-600"
+    },
+    {
+      "id": "ai-3",
+      "title": "SWE Agent",
+      "description": "Agent AI chuyên biệt cho kỹ thuật phần mềm, tự động hóa phát triển, debug và tối ưu hóa code.",
+      "icon": "🤖",
+      "color": "from-purple-500 to-violet-600"
+    }
+  ]
+}
